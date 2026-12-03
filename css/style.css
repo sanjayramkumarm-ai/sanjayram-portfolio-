@@ -130,3 +130,26 @@ footer .r{text-align:right}footer .r b{color:var(--lime);font-weight:500}
  .socials{position:static;align-self:flex-start;margin-top:22px}
  .who{align-self:flex-end;margin-top:22px}
 }
+
+/* selected work: left side stays, projects scroll up */
+.frame{overflow:clip}
+.work{display:grid;grid-template-columns:1fr 1.25fr;gap:6%;padding:90px 5%;align-items:start}
+.work-l{position:sticky;top:110px}
+.work-l h2{font-size:clamp(2.2rem,4.5vw,3.6rem);margin-bottom:22px;max-width:11ch}
+.work-l p{color:var(--mute);max-width:40ch;margin-bottom:26px}
+.more{font-weight:700;text-decoration:none;border-bottom:3px solid var(--lime);padding-bottom:4px}
+.work-r{display:flex;flex-direction:column;gap:80px}
+.wk{display:block;text-decoration:none}
+.wk img{display:block;width:100%;height:auto;background:#f3efe6;padding:10px;transition:transform .3s}
+.wk:nth-child(odd) img{transform:rotate(-1.2deg)}
+.wk:nth-child(even) img{transform:rotate(1deg)}
+.wk:hover img{transform:rotate(0) translateY(-4px)}
+.wm{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:20px}
+.wm h3{color:var(--lime);font-size:1.5rem;font-stretch:118%;font-weight:800;letter-spacing:0}
+.wm b{color:var(--lime);font-size:.9rem}
+.wk small{display:block;color:var(--mute);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin-top:6px}
+@media(max-width:860px){
+ .work{grid-template-columns:1fr;padding:60px 5%}
+ .work-l{position:static;margin-bottom:40px}
+ .work-r{gap:50px}
+}
