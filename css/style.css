@@ -116,3 +116,17 @@ footer .r{text-align:right}footer .r b{color:var(--lime);font-weight:500}
 .shot img{aspect-ratio:auto;height:auto;object-fit:contain}
 /* keep your face centered in the photo */
 .polaroid img{object-position:center 25%}
+
+/* mobile fixes */
+@media(max-width:860px){
+ header{flex-direction:column;align-items:flex-start;gap:10px;padding:14px 5%}
+ .logo{font-size:1.05rem;white-space:nowrap}
+ nav{gap:16px;flex-wrap:wrap}
+ nav a{font-size:.88rem;white-space:nowrap}
+ .tag{position:static;display:inline-block;align-self:flex-start;transform:rotate(-3deg);margin-bottom:12px}
+ .hl{padding:28px 5%}
+ .hl h1{font-size:clamp(4.5rem,24vw,8rem)}
+ .polaroid{margin-top:22px}
+ .socials{position:static;align-self:flex-start;margin-top:22px}
+ .who{align-self:flex-end;margin-top:22px}
+}
