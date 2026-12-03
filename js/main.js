@@ -1,4 +1,4 @@
-// Contact form: opens the visitor's email app with the message pre-filled
+﻿// Contact form: opens the visitor's email app with the message pre-filled
 const form=document.getElementById('f');
 if(form){
  form.addEventListener('submit',e=>{
@@ -39,12 +39,13 @@ if(form){
   }
   requestAnimationFrame(step);
  }
- if(still || !('IntersectionObserver' in window)) return;
+ if(!('IntersectionObserver' in window)) return;
  nums.forEach(function(n){ n.textContent = '0'; });
  var io = new IntersectionObserver(function(entries){
   entries.forEach(function(en){
    if(en.isIntersecting){ run(en.target); io.unobserve(en.target); }
   });
- }, { threshold: 0.6 });
+ }, { threshold: 0.25 });
  nums.forEach(function(n){ io.observe(n); });
 })();
+

@@ -1,4 +1,4 @@
-:root{--bg:#171611;--ink:#f3efe6;--mute:#b3ad9c;--lime:#dcff2b;--line:rgba(243,239,230,.14);--dark:#171611}
+﻿:root{--bg:#171611;--ink:#f3efe6;--mute:#b3ad9c;--lime:#dcff2b;--line:rgba(243,239,230,.14);--dark:#171611}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{background:#0e0d0a;color:var(--ink);font-family:Archivo,system-ui,sans-serif;font-size:17px;line-height:1.6;padding:12px}
@@ -158,4 +158,5 @@ footer .r{text-align:right}footer .r b{color:var(--lime);font-weight:500}
 .split span{display:inline-block;opacity:0;transform:translateY(55%) rotate(8deg);animation:pop .7s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i) * 110ms + 150ms)}
 @keyframes pop{to{opacity:1;transform:none}}
 .cnt{font-variant-numeric:tabular-nums}
-@media(prefers-reduced-motion:reduce){.split span{opacity:1;transform:none;animation:none}}
+
+
